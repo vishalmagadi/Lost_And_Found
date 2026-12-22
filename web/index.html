@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f6fb">
+    <meta name="description" content="A campus community to help lost belongings find their way home.">
+    <title>Findly — Campus Lost &amp; Found</title>
+    <link rel="stylesheet" href="/styles.css">
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" id="sidebar">
+        <a class="brand" href="/" data-page="dashboard" aria-label="Findly home">
+          <span class="brand-mark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.8 3.5a7.3 7.3 0 1 0 4.45 13.08l4.07 4.07 1.42-1.42-4.07-4.07A7.3 7.3 0 0 0 10.8 3.5Zm0 2a5.3 5.3 0 1 1 0 10.6 5.3 5.3 0 0 1 0-10.6Z"/><path d="m8.15 10.3 1.77 1.78 3.6-3.6 1.42 1.42-5.02 5.02-3.2-3.2 1.43-1.42Z"/></svg></span>
+          <span class="brand-copy"><strong>findly</strong><small>Campus lost &amp; found</small></span>
+        </a>
+
+        <div class="side-label">WORKSPACE</div>
+        <nav class="side-nav" aria-label="Main navigation">
+          <button class="nav-link active" data-page="dashboard"><span class="nav-icon">◫</span><span>Overview</span></button>
+          <button class="nav-link" data-page="browse"><span class="nav-icon">⌕</span><span>Browse items</span><span class="nav-count" id="nav-count">0</span></button>
+          <div class="side-label nav-section-label">COMMUNITY</div>
+          <button class="nav-link" data-page="report-lost"><span class="nav-icon">＋</span><span>Report lost</span></button>
+          <button class="nav-link" data-page="report-found"><span class="nav-icon">✳</span><span>Report found</span></button>
+          <button class="nav-link" data-page="matches"><span class="nav-icon">✧</span><span>Possible matches</span><span class="nav-count violet" id="match-count">0</span></button>
+        </nav>
+
+        <div class="sidebar-bottom">
+          <div class="help-card">
+            <span class="help-sparkle">✦</span>
+            <strong>Good things find their way.</strong>
+            <p>Every report helps our campus community.</p>
+            <button class="text-button" data-page="report-found">I found something <span>→</span></button>
+          </div>
+          <div class="campus-profile">
+            <div class="avatar">C</div>
+            <div><strong>Campus community</strong><small>Member space</small></div>
+            <span class="online-dot"></span>
+          </div>
+        </div>
+      </aside>
+
+      <main class="main-area">
+        <header class="topbar">
+          <button class="mobile-menu" id="mobile-menu" aria-label="Toggle menu">☰</button>
+          <div class="breadcrumb"><span>Workspace</span><span class="crumb-slash">/</span><strong id="breadcrumb-current">Overview</strong></div>
+          <div class="topbar-actions">
+            <div class="top-search"><span>⌕</span><input id="global-search" type="search" placeholder="Search an item..." aria-label="Search items"><kbd>/</kbd></div>
+            <button class="icon-button notification-button" aria-label="Notifications"><span>♧</span><i></i></button>
+            <div class="top-profile"><div class="avatar small-avatar">C</div><span>Campus user</span><span class="chevron">⌄</span></div>
+          </div>
+        </header>
+
+        <div class="content-wrap">
+          <div id="toast" class="toast" role="status" aria-live="polite"></div>
+          <section id="page-content" aria-live="polite"></section>
+          <footer class="footer"><span>Made for a more helpful campus <span class="heart">♥</span></span><span>Findly <span class="footer-dot">·</span> Lost &amp; Found</span></footer>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>
